@@ -1,0 +1,60 @@
+﻿## .NET ##
+## Ignoruj pliki buildów
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+## Pliki użytkownika VS
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Folder VS
+.vs/
+.vscode/
+
+## Pliki konfiguracyjne z sekretami
+
+
+## Azure publish settings
+*.PublishSettings
+*.pubxml
+*.pubxml.user
+
+## Rider
+.idea/
+*.sln.iml
+
+## Sekrety użytkownika
+secrets.json
+
+## Pliki tymczasowe
+*.cache
+*.log
+[Tt]emp/
+[Tt]mp/
+
+## Wyniki testów
+TestResults/
+*.trx
+
+## Pliki pakietów NuGet
+packages/
+*.nupkg
+
+## Azure Functions
+local.settings.json
+
+## macOS
+.DS_Store
+
+## Docker
+.dockerignore
+
+## Resharper
+_ReSharper.*/
+
+## Rider
+*.sln.iml

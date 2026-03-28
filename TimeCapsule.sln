@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36804.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimeCapsule", "TimeCapsule.csproj", "{58261D19-44F7-4389-AE8A-646A7BADD850}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{58261D19-44F7-4389-AE8A-646A7BADD850}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58261D19-44F7-4389-AE8A-646A7BADD850}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58261D19-44F7-4389-AE8A-646A7BADD850}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58261D19-44F7-4389-AE8A-646A7BADD850}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5A9F63D7-8871-4CEC-9D8D-DA0C5E7A74FF}
+	EndGlobalSection
+EndGlobal
