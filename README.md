@@ -1,4 +1,4 @@
-##Time Capsule
+## Time Capsule
 
 A web application for creating encrypted messages and files that automatically unlock at a selected point in the future. This project demonstrates the practical use of Azure, secure data storage, and a full-stack architecture (React + ASP.NET Core 8).
 
